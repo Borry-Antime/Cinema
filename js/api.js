@@ -9,21 +9,15 @@ let compteur = 0;
 let page = 1;
 
 async function chargerFilms() {
-    try {
-        const reponse = await fetch(url + "&s=Transformers&page=" + page);
-        const donnees = await reponse.json();
+    const reponse = await fetch(url + "&s=Transformers&page=" + page);
+    const donnees = await reponse.json();
 
-        // S'il reste des films, on les ajoute à la liste
-        if (donnees.Response === "True") {
-            films = films.concat(donnees.Search);
-            page = page + 1;
-        }
-
-        afficherFilms();
-    } catch (erreur) {
-        zoneFilms.textContent = "Impossible de charger les films.";
-        console.log(erreur);
+    if (donnees.Response === "True") {
+        films = films.concat(donnees.Search);
+        page = page + 1;
     }
+
+    afficherFilms();
 }
 
 // Affiche un seul film : le suivant dans la liste
