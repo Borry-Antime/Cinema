@@ -3,67 +3,75 @@ const url = "https://www.omdbapi.com/?apikey=" + apiKey;
 
 const zoneFilms = document.getElementById("films");
 const bouton = document.getElementById("charger");
+const recherche = document.getElementById("recherche");
 
-let films = [];
-let compteur = 0;
 let page = 1;
+let numeroRecherche = 0;
 
 async function chargerFilms() {
+    const numero = numeroRecherche;
+    bouton.disabled = true;
+
     try {
-        const reponse = await fetch(url + "&s=Transformers&page=" + page);
+        const reponse = await fetch(url + "&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
         const donnees = await reponse.json();
 
-        // S'il reste des films, on les ajoute à la liste
-        if (donnees.Response === "True") {
-            films = films.concat(donnees.Search);
-            page = page + 1;
+        if (numero !== numeroRecherche) {
+            return;
         }
 
-        afficherFilms();
+        if (donnees.Response === "True") {
+            donnees.Search.forEach(afficherUnFilm);
+
+            bouton.disabled = page * 10 >= Number(donnees.totalResults);
+            page++;
+        } else {
+            if (page === 1) {
+                zoneFilms.textContent = "Aucun film trouvé";
+            }
+        }
     } catch (erreur) {
-        zoneFilms.textContent = "Impossible de charger les films.";
         console.log(erreur);
+
+        if (numero === numeroRecherche) {
+            bouton.disabled = false;
+        }
     }
 }
 
-// Affiche un seul film : le suivant dans la liste
-function afficherUnFilm() {
-    // S'il n'y a plus de film, on s'arrête
-    if (compteur >= films.length) {
-        return;
-    }
-
-    const film = films[compteur];
-
-    const lien = document.createElement("a");
-    lien.href = "movie.html?id=" + film.imdbID;
+function afficherUnFilm(film) {
+    const carte = document.createElement("div");
 
     const image = document.createElement("img");
     image.src = film.Poster;
-    image.alt = film.Title;
     image.width = 200;
 
-    lien.appendChild(image);
-    zoneFilms.appendChild(lien);
+    const titre = document.createElement("h3");
+    titre.textContent = film.Title;
 
-    compteur = compteur + 1;
+    const lien = document.createElement("a");
+    lien.href = "movie.html?id=" + film.imdbID;
+    lien.textContent = "En savoir plus";
+
+    carte.appendChild(image);
+    carte.appendChild(titre);
+    carte.appendChild(lien);
+
+    zoneFilms.appendChild(carte);
 }
 
-// Affiche 3 films
-function afficherFilms() {
-    afficherUnFilm();
-    afficherUnFilm();
-    afficherUnFilm();
-}
+function rechercherFilms() {
+    numeroRecherche++;
+    page = 1;
+    zoneFilms.innerHTML = "";
+    bouton.disabled = true;
 
-function voirPlus() {
-    // Pas assez de films en réserve : on charge la page suivante
-    if (compteur + 3 > films.length) {
+    if (recherche.value.length >= 3) {
         chargerFilms();
-    } else {
-        afficherFilms();
     }
 }
 
-bouton.addEventListener("click", voirPlus);
-chargerFilms();
+recherche.addEventListener("input", rechercherFilms);
+bouton.addEventListener("click", chargerFilms);
+
+bouton.disabled = true;
