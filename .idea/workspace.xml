@@ -5,10 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4249d54d-6e08-439e-8202-36c857d23f93" name="Changes" comment="First push">
-      <change afterPath="$PROJECT_DIR$/css/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/js/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Cinema.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/js/movie.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/api.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/movie.html" beforeDir="false" afterPath="$PROJECT_DIR$/movie.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,45 +22,48 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="HTML File" />
-        <option value="JavaScript File" />
         <option value="CSS File" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Borry-Antime"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Borry-Antime&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Borry-Antime/Cinema.git",
-    "accountId": "f1b23828-6da1-4d0f-bbe0-9f48daf2550e"
+}</component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="09d216a5-deb0-4da5-8f63-40c6600db17e" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Borry-Antime/Cinema.git&quot;,
+    &quot;accountId&quot;: &quot;09d216a5-deb0-4da5-8f63-40c6600db17e&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2484362682865309" />
-      <entry key="MS500" value="3.5054237527152226" />
-      <entry key="S2" value="7.775616228848891" />
-      <entry key="S5" value="9.949651849760183" />
-      <entry key="S10" value="10.9003488050791" />
-      <entry key="S30" value="11.619963077978404" />
-      <entry key="S60" value="11.874244494021866" />
-      <entry key="M2" value="12.212984372364767" />
-      <entry key="M5" value="13.468193027624586" />
-      <entry key="M10" value="15.259209525736177" />
-      <entry key="M15" value="16.35033819338217" />
-      <entry key="M30" value="17.86951704417958" />
-      <entry key="H1" value="18.844029440621934" />
-      <entry key="H2" value="19.397235257275" />
-      <entry key="H4" value="19.692138445642488" />
-      <entry key="D1" value="19.947764610925603" />
-      <entry key="W1" value="19.9925148083706" />
+      <entry key="MS100" value="1.0241827508543422" />
+      <entry key="MS500" value="2.5928261976732214" />
+      <entry key="S2" value="7.3839839100261955" />
+      <entry key="S5" value="10.194977503361041" />
+      <entry key="S10" value="11.478805722423585" />
+      <entry key="S30" value="12.468198792833725" />
+      <entry key="S60" value="12.796446954488333" />
+      <entry key="M2" value="13.172910179286134" />
+      <entry key="M5" value="14.45049844352225" />
+      <entry key="M10" value="16.249182415653085" />
+      <entry key="M15" value="17.343174668022726" />
+      <entry key="M30" value="18.865602055966868" />
+      <entry key="H1" value="19.841965081687402" />
+      <entry key="H2" value="20.396172746924808" />
+      <entry key="H4" value="20.691599106216813" />
+      <entry key="D1" value="20.947673553109844" />
+      <entry key="W1" value="20.992501770903374" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,30 +85,33 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.086154280362874" />
-      <entry key="MS500" value="3.402375423691957" />
-      <entry key="S2" value="7.713903873814505" />
-      <entry key="S5" value="9.917216074134053" />
-      <entry key="S10" value="10.88240404707055" />
-      <entry key="S30" value="11.61339754907401" />
-      <entry key="S60" value="11.86989200820509" />
-      <entry key="M2" value="12.209158787237618" />
-      <entry key="M5" value="13.46499723135393" />
-      <entry key="M10" value="15.256791251108707" />
-      <entry key="M15" value="16.348432261277726" />
-      <entry key="M30" value="17.868372015498185" />
-      <entry key="H1" value="18.84339794242781" />
-      <entry key="H2" value="19.39690311736369" />
-      <entry key="H4" value="19.691968052381586" />
-      <entry key="D1" value="19.94773559143178" />
-      <entry key="W1" value="19.992510647259895" />
+      <entry key="MS100" value="0.04040971132228952" />
+      <entry key="MS500" value="2.000391222721016" />
+      <entry key="S2" value="7.154342560985956" />
+      <entry key="S5" value="10.08915263737733" />
+      <entry key="S10" value="11.422882492216589" />
+      <entry key="S30" value="12.448658362775847" />
+      <entry key="S60" value="12.785571196653272" />
+      <entry key="M2" value="13.165815869281882" />
+      <entry key="M5" value="14.445993040552294" />
+      <entry key="M10" value="16.246108611539615" />
+      <entry key="M15" value="17.340831443913558" />
+      <entry key="M30" value="18.864238190624736" />
+      <entry key="H1" value="19.84122410291206" />
+      <entry key="H2" value="20.395785848825845" />
+      <entry key="H4" value="20.691401329057136" />
+      <entry key="D1" value="20.947639968935462" />
+      <entry key="W1" value="20.99249695767796" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NCNTVfEUOKOd5BGc5v66EYrQpH" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -117,6 +126,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
     "javascript.preferred.runtime.type.id": "node",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -124,7 +134,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "liveEdit"
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -142,6 +152,8 @@
       <option name="presentableId" value="Default" />
       <updated>1796747096939</updated>
       <workItem from="1796747097975" duration="2165000" />
+      <workItem from="1797086083965" duration="4526000" />
+      <workItem from="1797198143268" duration="1264000" />
     </task>
     <task id="LOCAL-00001" summary="First push">
       <option name="closed" value="true" />
