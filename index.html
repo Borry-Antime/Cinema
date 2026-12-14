@@ -6,6 +6,7 @@
     <title>CinéVillage - Accueil</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
 <header>
@@ -21,13 +22,20 @@
 
 <main>
     <h1>CinéVillage</h1>
+
     <h2>Films tendances</h2>
 
     <div id="FilmsTendances"></div>
+
+    <h2>Films de l'année 2024</h2>
+
+    <div id="films"></div>
+
     <button id="charger">Charger plus de films de 2024</button>
-    <script src="js/Tendances.js"></script>
 </main>
 
+<script src="js/Tendances.js"></script>
+<script type="module" src="js/api.js"></script>
 
 </body>
 </html>
