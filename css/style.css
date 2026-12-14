@@ -190,3 +190,73 @@ button:disabled {
     border-radius: 8px;
 }
 
+
+#films, #FilmsTendances {
+    display: grid;
+    grid-template-columns: repeat(5, 2fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+#films > div, #FilmsTendances > div {
+    background-color: #222222;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+#films > div:hover, #FilmsTendances > div:hover {
+    transform: scale(1.03);
+}
+
+#films img, #FilmsTendances img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#films p, #FilmsTendances p {
+    color: #BBBBBB;
+    font-size: 14px;
+}
+
+#films a, #FilmsTendances a {
+    display: inline-block;
+    background-color: #E50914;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    color: white;
+}
+
+#films a:hover, #FilmsTendances a:hover {
+    background-color: #B20710;
+}
+
+#films > div, #FilmsTendances > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#films a, #FilmsTendances a {
+    margin-top: auto;
+}
+
+
+
+
+
+@media (max-width: 1000px) {
+    #films, #FilmsTendances {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #films, #FilmsTendances {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
