@@ -1,0 +1,21 @@
+.bandeau{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    a{
+        text-decoration: none;
+    }
+    margin-right: 5rem;
+}
+
+.categories{
+    color: black;
+    margin-left: 15px;
+}
+
+.logo{
+    height: 50px;
+    width:75px;
+    margin-left: 2rem;
+}
