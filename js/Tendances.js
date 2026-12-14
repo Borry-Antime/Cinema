@@ -1,4 +1,4 @@
-const mesFilms = ["Inception", "Interstellar", "Gladiator", "Titanic", "Avatar"];
+const mesFilms = ["reze", "Interstellar", "Gladiator", "Titanic", "Avatar"];
 const zoneTendances = document.getElementById("FilmsTendances");
 
 async function afficherTendances() {
