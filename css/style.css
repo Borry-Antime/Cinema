@@ -4,6 +4,33 @@ body{
     margin: 0;
 }
 
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #161616;
+    padding: 10px 30px;
+}
+
+.logo {
+    width: 100px;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+    background-color: transparent;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: red;
+}
+
 
 .categories{
     color: #ffffff;
