@@ -12,31 +12,15 @@ async function chargerFilms() {
     const numero = numeroRecherche;
     bouton.disabled = true;
 
-    try {
-        const reponse = await fetch(url + "&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
-        const donnees = await reponse.json();
+    const reponse = await fetch(url + "&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
+    const donnees = await reponse.json();
 
-        if (numero !== numeroRecherche) {
-            return;
-        }
-
-        if (donnees.Response === "True") {
-            donnees.Search.forEach(afficherUnFilm);
-
-            bouton.disabled = page * 10 >= Number(donnees.totalResults);
-            page++;
-        } else {
-            if (page === 1) {
-                zoneFilms.textContent = "Aucun film trouvé";
-            }
-        }
-    } catch (erreur) {
-        console.log(erreur);
-
-        if (numero === numeroRecherche) {
-            bouton.disabled = false;
-        }
+    if (numero !== numeroRecherche) {
+        return;
     }
+    donnees.Search.forEach(afficherUnFilm);
+    bouton.disabled = page * 10 >= Number(donnees.totalResults);
+    page++;
 }
 
 function afficherUnFilm(film) {
