@@ -1,5 +1,4 @@
-const apiKey = "871b6f74";
-const url = "https://www.omdbapi.com/?apikey=" + apiKey;
+import { recupererDonnees } from "./commun.js";
 
 const zoneFilms = document.getElementById("films");
 const bouton = document.getElementById("charger");
@@ -13,8 +12,7 @@ async function chargerFilms() {
     bouton.disabled = true;
 
     try {
-        const reponse = await fetch(url + "&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
-        const donnees = await reponse.json();
+        const donnees = await recupererDonnees("&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
 
         if (numero !== numeroRecherche) {
             return;

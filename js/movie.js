@@ -1,5 +1,4 @@
-const apiKey = "871b6f74";
-const url = "https://www.omdbapi.com/?apikey=" + apiKey;
+import { recupererDonnees } from "./commun.js";
 
 const zoneFilm = document.getElementById("film");
 
@@ -9,8 +8,7 @@ const id = parametres.get("id");
 
 async function afficherFilm() {
     try {
-        const reponse = await fetch(url + "&i=" + id + "&plot=full");
-        const film = await reponse.json();
+        const film = await recupererDonnees("&i=" + id + "&plot=full");
 
         if (film.Response === "False") {
             zoneFilm.textContent = "Film introuvable.";
