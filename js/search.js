@@ -61,14 +61,10 @@ function afficherUnFilm(film) {
 }
 
 function rechercherFilms() {
-    numeroRecherche++;
     page = 1;
     zoneFilms.innerHTML = "";
     bouton.disabled = true;
-
-    if (recherche.value.length >= 3) {
-        chargerFilms();
-    }
+    chargerFilms();
 }
 
 recherche.addEventListener("input", rechercherFilms);
