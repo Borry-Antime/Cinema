@@ -2,12 +2,10 @@ import { recupererDonnees } from "./commun.js";
 
 const zoneFilm = document.getElementById("film");
 
-// Lire l'identifiant dans l'adresse : movie.html?id=tt0418279
 const parametres = new URLSearchParams(window.location.search);
 const id = parametres.get("id");
 
 async function afficherFilm() {
-    try {
         const film = await recupererDonnees("&i=" + id + "&plot=full");
 
         if (film.Response === "False") {
@@ -49,11 +47,6 @@ async function afficherFilm() {
             paragraphe.textContent = note.Source + " : " + note.Value;
             document.getElementById("notes").appendChild(paragraphe);
         });
-
-    } catch (erreur) {
-        zoneFilm.textContent = "Impossible de charger le film.";
-        console.log(erreur);
-    }
 }
 
 if (id === null) {
