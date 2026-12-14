@@ -4,19 +4,9 @@ body{
     margin: 0;
 }
 
-.bandeau{
-    justify-content: space-between;
-    display: flex;
-    align-items: center;
-    background-color: #FFFFFF;
-    a{
-        text-decoration: none;
-    }
-    margin-right: 5rem;
-}
 
 .categories{
-    color: black;
+    color: #ffffff;
     margin-left: 15px;
 }
 
@@ -25,3 +15,151 @@ body{
     width:75px;
     margin-left: 2rem;
 }
+
+body {
+    margin: 0;
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #E50914;
+    text-align: center;
+    font-size: 45px;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: #202020;
+    padding: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #E50914;
+}
+
+#films {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+#films > div {
+    background-color: #222222;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+#films > div:hover {
+    transform: scale(1.03);
+}
+
+#films img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#films p {
+    color: #BBBBBB;
+    font-size: 14px;
+}
+
+#films a {
+    display: inline-block;
+    background-color: #E50914;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#films a:hover {
+    background-color: #B20710;
+    color: white;
+}
+
+#recherche {
+    display: block;
+    width: 80%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 15px;
+    background-color: #222222;
+    color: white;
+    border: 2px solid #444444;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+#recherche:focus {
+    border-color: #E50914;
+    outline: none;
+}
+
+button {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background-color: #E50914;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #B20710;
+}
+
+button:disabled {
+    background-color: #555555;
+    cursor: default;
+}
+
+#film {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #222222;
+    border-radius: 10px;
+}
+
+#film img {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+#film h3 {
+    color: #E50914;
+}
+
+#film p {
+    line-height: 1.6;
+}
+
+#notes {
+    background-color: #303030;
+    padding: 15px;
+    border-radius: 8px;
+}
+
