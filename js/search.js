@@ -8,22 +8,39 @@ let page = 1;
 let numeroRecherche = 0;
 
 async function chargerFilms() {
-    const numero = numeroRecherche;
+    let numero = numeroRecherche;
     bouton.disabled = true;
 
-    const donnees = await recupererDonnees("&s=" + encodeURIComponent(recherche.value) + "&type=movie&page=" + page);
+    let nomFilm = recherche.value;
+    let url = "&s=" + encodeURIComponent(nomFilm) + "&type=movie&page=" + page;
 
-    if (numero !== numeroRecherche) {
+    const donnees = await recupererDonnees(url);
+
+    if (numero != numeroRecherche) {
         return;
     }
 
     if (donnees.Response == "True") {
-        donnees.Search.forEach(afficherUnFilm);
+        let films = donnees.Search;
 
-        bouton.disabled = page * 10 >= Number(donnees.totalResults);
-        page++;
+        for (let i = 0; i < films.length; i++) {
+            let film = films[i];
+            afficherUnFilm(film);
+        }
+
+        if (page * 10 >= Number(donnees.totalResults)) {
+            bouton.disabled = true;
+        } else {
+            bouton.disabled = false;
+        }
+
+        page = page + 1;
+
     } else {
+        bouton.disabled = true;
+
         if (page == 1) {
+            zoneFilms.innerHTML = "";
             zoneFilms.textContent = "Aucun film trouvé";
         }
     }
@@ -40,7 +57,8 @@ function afficherUnFilm(film) {
     titre.textContent = film.Title;
 
     const lien = document.createElement("a");
-    lien.href = "movie.html?id=" + film.imdbID;
+    let id = film.imdbID;
+    lien.href = "movie.html?id=" + id;
     lien.textContent = "En savoir plus";
 
     carte.appendChild(image);
@@ -52,9 +70,17 @@ function afficherUnFilm(film) {
 
 function rechercherFilms() {
     page = 1;
+    numeroRecherche++;
+
     zoneFilms.innerHTML = "";
     bouton.disabled = true;
-    chargerFilms();
+
+    if (recherche.value != "") {
+        chargerFilms();
+    } else {
+        zoneFilms.innerHTML = "";
+        bouton.disabled = true;
+    }
 }
 
 recherche.addEventListener("input", rechercherFilms);
