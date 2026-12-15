@@ -34,24 +34,15 @@ let compteur2024 = 0;
 async function chargerFilms2024() {
     bouton.disabled = true;
     console.log("Bouton cliqué");
-    try {
         for (let i = 0; i < 5 && compteur2024 < films2024.length; i++) {
             const titre = films2024[compteur2024];
-
             const reponse = await fetch(url + "&t=" + encodeURIComponent(titre) + "&y=2024&type=movie&plot=short");
             const film = await reponse.json();
-
-            if (film.Response === "True") {
+            if (film.Response == "True") {
                 afficherUnFilm(film);
-            } else {
-                console.log(film.Error);
             }
-
             compteur2024++;
         }
-    } catch (erreur) {
-        console.log(erreur);
-    }
 
     bouton.disabled = compteur2024 >= films2024.length;
 }
@@ -73,12 +64,10 @@ function afficherUnFilm(film) {
     const lien = document.createElement("a");
     lien.href = "movie.html?id=" + film.imdbID;
     lien.textContent = "En savoir plus";
-
     carte.appendChild(image);
     carte.appendChild(titre);
     carte.appendChild(resume);
     carte.appendChild(lien);
-
     zoneFilms.appendChild(carte);
 }
 

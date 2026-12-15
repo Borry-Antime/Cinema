@@ -8,16 +8,11 @@ const id = parametres.get("id");
 async function afficherFilm() {
         const film = await recupererDonnees("&i=" + id + "&plot=full");
 
-        if (film.Response === "False") {
-            zoneFilm.textContent = "Film introuvable.";
-            return;
-        }
+    let dateDVD = "Non disponible";
 
-        let dateDVD = "Non disponible";
-
-        if (film.DVD && film.DVD !== "N/A") {
-            dateDVD = new Date(film.DVD).toLocaleDateString("fr-FR");
-        }
+    if (film.DVD && film.DVD != "N/A") {
+        dateDVD = film.DVD;
+    }
 
         zoneFilm.innerHTML = `
             <h2 id="titre"></h2>
@@ -49,8 +44,4 @@ async function afficherFilm() {
         });
 }
 
-if (id === null) {
-    zoneFilm.textContent = "Choisis un film depuis la page d'accueil.";
-} else {
-    afficherFilm();
-}
+afficherFilm();

@@ -17,13 +17,13 @@ async function chargerFilms() {
         return;
     }
 
-    if (donnees.Response === "True") {
+    if (donnees.Response == "True") {
         donnees.Search.forEach(afficherUnFilm);
 
         bouton.disabled = page * 10 >= Number(donnees.totalResults);
         page++;
     } else {
-        if (page === 1) {
+        if (page == 1) {
             zoneFilms.textContent = "Aucun film trouvé";
         }
     }

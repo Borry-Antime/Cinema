@@ -6,7 +6,7 @@ async function afficherTendances() {
         const reponse = await fetch("https://www.omdbapi.com/?apikey=871b6f74&t=" + encodeURIComponent(titre));
         const film = await reponse.json();
 
-        if (film.Response === "True") {
+        if (film.Response == "True") {
             const carte = document.createElement("div");
 
             const image = document.createElement("img");
